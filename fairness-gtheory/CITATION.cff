@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and this software repository."
+title: "fairness-gtheory: Reliable fairness auditing via multivariate generalizability theory"
+authors:
+  - family-names: Karunanayaka
+    given-names: R. C.
+    affiliation: "University of the Fraser Valley"
+license: MIT
+repository-code: "https://github.com/USERNAME/fairness-gtheory"
+preferred-citation:
+  type: article
+  title: "Decomposing the uncertainty of AI fairness audits: a multivariate generalizability framework"
+  authors:
+    - family-names: Karunanayaka
+      given-names: R. C.
+      affiliation: "University of the Fraser Valley"
+  journal: "RSS: Data Science and Artificial Intelligence"
+  year: 2026
+  notes: "to appear"

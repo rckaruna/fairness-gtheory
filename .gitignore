@@ -1,0 +1,26 @@
+# Data is NEVER committed. MIMIC's DUA forbids redistribution; a pushed
+# CSV is a real compliance breach. Bios/DDI are restricted too. No
+# exceptions, including derived/cohort files.
+data/
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# LaTeX build
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# OS
+.DS_Store
+Thumbs.db

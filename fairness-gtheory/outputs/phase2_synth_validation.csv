@@ -1,0 +1,13 @@
+"metric","value"
+"qform_common",1.5265422709239e-05
+"qform_diff",0.00158768055801539
+"qform_diff_true",0.0018
+"recover_Sigma_q_relerr",0.141369046090123
+"recover_Sigma_e_relerr",0.0171088314013914
+"Phi_flat",0.996944365519682
+"Phi_optimal",0.997565715198895
+"nt_A",336.013856609694
+"nt_B",387.995381130102
+"nt_C",0
+"achieved_err",2.12567501122939e-05
+"cs_bound",2.12567501122939e-05

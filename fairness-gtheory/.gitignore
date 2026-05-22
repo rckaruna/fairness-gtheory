@@ -1,0 +1,36 @@
+# Data: never committed. MIMIC-IV is governed by the PhysioNet Data Use
+# Agreement which forbids redistribution; Bias-in-Bios is pulled at runtime
+# by 01_get_bios.R; DDI is gated behind a Stanford AIMI research agreement.
+# No derived or cohort files under data/ are ever committed.
+data/
+
+# MIMIC-derived outputs: cohort files, label tables, anything traceable to
+# MIMIC must stay out of version control even when produced by the project.
+outputs/mimic_*
+outputs/*mimic*
+
+# DDI-derived outputs: same policy.
+outputs/ddi_*
+outputs/*ddi*
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# OS
+.DS_Store
+Thumbs.db
